@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "2.2.1",
+  "latestVersionCode": 8,
+  "latestVersionName": "2.4.0",
   "apkUrl": "https://github.com/paybridgemfs/sstv-version/releases/latest/download/sstv.apk",
   "forceUpdate": true
 }
